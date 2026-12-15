@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 0.6.0 - released 2026.12.15
 
 - Throttle at the network layer instead of per request, so new connections
   cost a TCP handshake round trip (and a TLS handshake for HTTPS).

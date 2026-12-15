@@ -1,6 +1,6 @@
 [package]
 name = "yocalhost"
-version = "0.5.0"
+version = "0.6.0"
 edition = "2021"
 description = "Benchmark network clients by simulating latency and limiting bandwidth. Supports HTTP(S) or proxy for any TCP service."
 license = "MIT OR Apache-2.0"
