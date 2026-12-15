@@ -21,9 +21,9 @@ hyper = { version = "1.4.1", features = ["full"] }
 hyper-staticfile = "0.10.1"
 hyper-util = { version = "0.1.7", features = ["full"] }
 log = "0.4.20"
-rcgen = { version = "0.14.10", default-features = false, features = ["crypto", "pem", "ring"] }
+rcgen = { version = "0.14.10", default-features = false, features = ["crypto", "pem", "aws_lc_rs"] }
 tokio = { version = "1.32.0", features = ["full"] }
-tokio-rustls = { version = "0.26.6", default-features = false, features = ["logging", "ring", "tls12"] }
+tokio-rustls = { version = "0.26.6", default-features = false, features = ["logging", "aws_lc_rs", "tls12"] }
 
 [dev-dependencies]
 http-body-util = "0.1.2"
